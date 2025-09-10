@@ -1,0 +1,166 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Reset */
+
+/* Make body a flex container */
+html, body {
+  height: 100%;            /* full height */
+  font-size: 18px;         /* Increased base font size */
+}
+
+body {
+  display: flex;
+  flex-direction: column;  /* stack header, content, footer */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;        /* Slightly larger line height */
+  background: #f4f4f9;
+  color: #333;
+}
+
+/* Main content grows */
+main {
+  flex: 1;                 /* takes up remaining space */
+}
+
+/* Footer stays at bottom */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 18px; /* Increased font size */
+}
+
+/* Navbar */
+header {
+  background: #222;
+  color: #fff;
+  padding: 15px 0; /* Slightly more padding */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav .logo {
+  font-size: 26px; /* Increased font size */
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 18px; /* Increased font size */
+}
+
+nav ul li a:hover {
+  color: #00adb5;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+  font-size: 30px; /* Increased font size for sections */
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('https://source.unsplash.com/1600x900/?technology,code') no-repeat center/cover;
+  color: #fff;
+  text-align: center;
+}
+
+.home h1 span {
+  color: #00adb5;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px; /* Slightly larger button */
+  background: #00adb5;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+  font-size: 18px; /* Increased font size */
+}
+
+.btn:hover {
+  background: #007c85;
+}
+
+.about, .skills, .projects, .contact {
+  background: #fff;
+  margin: 20px 0;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-size: 25px; /* Increased font size */
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #00adb5;
+  font-size: 28px; /* Larger headings */
+}
+
+/* Projects */
+.projects .project-card {
+  background: #f9f9f9;
+  margin: 15px 0;
+  padding: 20px;
+  border-left: 5px solid #00adb5;
+  border-radius: 5px;
+  font-size: 25px; /* Increased font size */
+}
+
+/* Contact */
+.contact p {
+  margin: 10px 0;
+}
+
+.contact a {
+  color: #00adb5;
+  text-decoration: none;
+  font-size: 18px; /* Increased font size */
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+  font-size: 18px; /* Increased font size */
+}
